@@ -4,9 +4,9 @@ A private list of the comics and manga you still need to get. It answers two que
 
 <img src="icons/new-issue.png" width="160" alt="The Pull List icon: a comic book with a red burst">
 
-![The To get page: four new releases on top, and what is still to get for seven series below](docs/to-get.png)
+![The To get page: new releases on top, and what is still to get for each series below](docs/to-get.jpg)
 
-*The series and covers shown are made up.*
+*The list and dates shown are made up. Covers belong to their publishers.*
 
 It is not a catalog. If you keep your files in [Komga](https://komga.org), the app can read what is there and check things off for you.
 
@@ -18,7 +18,7 @@ It is not a catalog. If you keep your files in [Komga](https://komga.org), the a
 - Your list works offline. Checking, searching and covers need the internet.
 - If a release is missing, add it yourself: **Following**, **More**.
 
-![The Following page: seven series, each with what to collect and where to start](docs/following.png)
+![The Following page: each series with what to collect and where to start](docs/following.jpg)
 
 ## Where releases come from
 
