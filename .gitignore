@@ -1,0 +1,7 @@
+# Your own lists, backups, spreadsheet exports and Komga files stay out of the repository.
+*.json
+*.csv
+*.zip
+backups/
+
+.DS_Store
